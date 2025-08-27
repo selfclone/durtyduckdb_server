@@ -1,0 +1,1 @@
+PATH_TO_DB_FOLDER = '/home/slava/duckdb_bases/'
